@@ -1,0 +1,17 @@
+# Intermediate HTML files
+*.html
+
+# Generated PDFs (keep source, ignore output)
+pdf/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
